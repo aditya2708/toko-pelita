@@ -58,3 +58,5 @@ Jalankan suite yang tersedia di container dengan database SQLite sementara.
 ```powershell
 docker compose exec -e APP_ENV=testing -e DB_CONNECTION=sqlite -e DB_DATABASE=:memory: -e SESSION_DRIVER=array app php artisan test
 ```
+
+Tambahkan `--filter=CashierTransactionTest` untuk menjalankan hanya tes yang memeriksa penyimpanan transaksi dan pengurangan stok pada penjualan produk serta paket.
